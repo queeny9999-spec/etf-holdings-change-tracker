@@ -10,8 +10,9 @@
 thead tr{height:34px}tbody tr,tbody td{height:34px}tbody td{white-space:nowrap}.report-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}.report-grid .total td{font-weight:900;border-top:2px solid var(--line)}.report-grid .report-empty{padding:28px;color:var(--muted);text-align:center}.legend{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.legend-item{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:6px;font-size:12px;font-weight:800}.legend-item i{width:12px;height:12px;border-radius:3px;display:inline-block}.legend-item.new{background:rgba(242,213,107,.58);color:#241d00}.legend-item.new i,.fresh-buy{background:rgba(242,213,107,.58)!important;color:#241d00!important}.legend-item.dual{background:rgba(154,120,212,.62);color:#fff}.legend-item.dual i,.dual-buy{background:rgba(154,120,212,.62)!important;color:#fff!important}.date-col{width:70px;min-width:70px;max-width:70px;text-align:center!important;padding-left:5px;padding-right:5px}.trust-table th:first-child,.trust-table td:first-child{width:34px;min-width:34px;max-width:34px;text-align:center!important;padding-left:4px;padding-right:4px}
 @media(max-width:760px){.report-grid{grid-template-columns:1fr}.shell{padding-left:0}.side{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,auto);align-items:center;gap:5px;padding:8px 10px}.brand{margin:0;white-space:nowrap}.nav-item{padding:8px 7px;font-size:13px;white-space:nowrap}.side-foot{display:block;grid-column:1/-1;margin:0;padding:2px 6px 0;font-size:12px}.main{font-size:20px}.main h1{font-size:32px}.main .sub{font-size:17px}.tab{font-size:17px;padding:10px 14px}.fund-title{font-size:22px}.fund-meta{font-size:15px}.metric span{font-size:15px}.metric strong{font-size:26px}.table-title{font-size:18px}.legend-item{font-size:15px}.source{font-size:14px}.table-card{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:thin}.table-card table:not(.trust-table) th:first-child,.table-card table:not(.trust-table) td:first-child{position:sticky;left:0;z-index:2;background:var(--panel)}.trust-table th:first-child,.trust-table td:first-child{position:sticky;left:0;z-index:3;background:var(--panel)}.trust-table th:nth-child(2),.trust-table td:nth-child(2){position:sticky;left:34px;z-index:2;background:var(--panel)}.table-card th,.table-card td{padding-top:9px;padding-bottom:9px}.table-card th{font-size:15px}.table-card td{font-size:18px}.stock-btn{padding:4px 0}}
 </style>
-</head><body><div class="shell"><aside class="side"><div class="brand">ETF 追蹤<small>官方持股資料</small></div><div class="nav-label">主要功能</div><button class="nav-item active" data-page="active">主動式 ETF</button><button class="nav-item" data-page="trust">主動式ETF買賣超</button><button class="nav-item" data-page="market">大盤日報</button><div class="side-foot" id="sideDate"></div></aside><main class="main"><header class="top"><div><h1 id="pageTitle"></h1><p class="sub" id="pageSub"></p></div><div class="status" id="status"></div></header><section id="app"></section></main></div><script src="https://xiaoyu-etf.pages.dev/data.js?v=20261214"></script><script>
+</head><body><div class="shell"><aside class="side"><div class="brand">ETF 追蹤<small>官方持股資料</small></div><div class="nav-label">主要功能</div><button class="nav-item active" data-page="active">主動式 ETF</button><button class="nav-item" data-page="trust">主動式ETF買賣超</button><button class="nav-item" data-page="market">大盤日報</button><div class="side-foot" id="sideDate"></div></aside><main class="main"><header class="top"><div><h1 id="pageTitle"></h1><p class="sub" id="pageSub"></p></div><div class="status" id="status"></div></header><section id="app"></section></main></div><script src="https://xiaoyu-etf.pages.dev/data.js?v=20261215"></script><script>
 const dates=[
+  "12/15",
   "12/14",
   "12/11",
   "12/10",
@@ -20,10 +21,10 @@ const dates=[
   "12/07",
   "12/04",
   "12/03",
-  "12/02",
-  "12/01"
+  "12/02"
 ];
 const days=[
+  "二",
   "一",
   "五",
   "四",
@@ -32,101 +33,100 @@ const days=[
   "一",
   "五",
   "四",
-  "三",
-  "二"
+  "三"
 ];
 const source={
   "00981A": {
     "name": "主動統一台股增長",
     "issuer": "統一投信",
-    "date": "2026/12/14",
-    "nav": "20.04",
-    "stockWeight": "93.319%",
+    "date": "2026/12/15",
+    "nav": "19.35",
+    "stockWeight": "92.214%",
     "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
     "rows": [
       [
         "2330",
         "台積電",
         "20216000",
-        "17.080%"
+        "17.260%"
       ],
       [
         "2383",
         "台光電",
         "5432000",
-        "8.190%"
+        "8.230%"
       ],
       [
         "3017",
         "奇鋐",
         "7732000",
-        "7.440%"
+        "7.280%"
       ],
       [
         "2454",
         "聯發科",
-        "5227000",
-        "7.430%"
+        "4793000",
+        "6.860%"
       ],
       [
         "2345",
         "智邦",
         "8363000",
-        "5.700%"
+        "5.660%"
       ],
       [
         "3711",
         "日月光投控",
         "27417000",
-        "5.690%"
+        "5.650%"
       ],
       [
         "3653",
         "健策",
         "2639000",
-        "5.460%"
+        "5.410%"
       ],
       [
         "3037",
         "欣興",
         "20843000",
-        "5.200%"
+        "5.020%"
       ],
       [
         "6223",
         "旺矽",
         "2813000",
-        "4.550%"
-      ],
-      [
-        "2308",
-        "台達電",
-        "8106000",
-        "3.140%"
+        "4.440%"
       ],
       [
         "2327",
         "國巨*",
         "23519000",
-        "3.140%"
+        "3.310%"
+      ],
+      [
+        "2308",
+        "台達電",
+        "8106000",
+        "3.180%"
       ],
       [
         "3443",
         "創意",
         "1224000",
-        "3.020%"
-      ],
-      [
-        "3665",
-        "貿聯-KY",
-        "4539848",
-        "2.460%"
+        "3.140%"
       ],
       [
         "2368",
         "金像電",
         "9220000",
-        "2.430%"
+        "2.450%"
+      ],
+      [
+        "3665",
+        "貿聯-KY",
+        "4539848",
+        "2.380%"
       ],
       [
         "2303",
@@ -138,19 +138,19 @@ const source={
         "6274",
         "台燿",
         "7342000",
-        "1.710%"
-      ],
-      [
-        "3189",
-        "景碩",
-        "6155000",
-        "1.060%"
+        "1.730%"
       ],
       [
         "6805",
         "富世達",
         "1877000",
-        "1.040%"
+        "1.020%"
+      ],
+      [
+        "3189",
+        "景碩",
+        "6155000",
+        "1.020%"
       ],
       [
         "5274",
@@ -162,25 +162,25 @@ const source={
         "6669",
         "緯穎",
         "1582561",
-        "0.910%"
+        "0.930%"
       ],
       [
         "3231",
         "緯創",
-        "14258000",
-        "0.860%"
+        "8461000",
+        "0.510%"
       ],
       [
         "2449",
         "京元電子",
         "7956450",
-        "0.520%"
+        "0.510%"
       ],
       [
         "8996",
         "高力",
         "981000",
-        "0.470%"
+        "0.460%"
       ],
       [
         "6510",
@@ -192,7 +192,7 @@ const source={
         "2317",
         "鴻海",
         "4637000",
-        "0.400%"
+        "0.410%"
       ],
       [
         "3264",
@@ -213,15 +213,15 @@ const source={
         "0.260%"
       ],
       [
-        "2891",
-        "中信金",
-        "9355000",
-        "0.220%"
-      ],
-      [
         "3533",
         "嘉澤",
         "372000",
+        "0.230%"
+      ],
+      [
+        "2891",
+        "中信金",
+        "9355000",
         "0.220%"
       ],
       [
@@ -229,12 +229,6 @@ const source={
         "台表科",
         "2332000",
         "0.160%"
-      ],
-      [
-        "4979",
-        "華星光",
-        "957000",
-        "0.110%"
       ],
       [
         "6191",
@@ -253,6 +247,12 @@ const source={
         "金居",
         "654000",
         "0.070%"
+      ],
+      [
+        "4979",
+        "華星光",
+        "444000",
+        "0.050%"
       ],
       [
         "2301",
@@ -346,9 +346,9 @@ const source={
       ]
     ],
     "sourceFundCode": "49YTW",
-    "assetDate": "2026/12/14",
-    "netAssets": "242656228525",
-    "units": "12108709000",
+    "assetDate": "2026/12/15",
+    "netAssets": "234290372202",
+    "units": "12107709000",
     "retiredRows": [
       [
         "3661",
@@ -379,124 +379,118 @@ const source={
   "00403A": {
     "name": "主動統一升級50",
     "issuer": "統一投信",
-    "date": "2026/12/14",
-    "nav": "7.47",
-    "stockWeight": "81.051%",
+    "date": "2026/12/15",
+    "nav": "7.26",
+    "stockWeight": "79.753%",
     "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=63YTW",
     "rows": [
       [
         "2330",
         "台積電",
         "8850000",
-        "16.830%"
+        "16.910%"
       ],
       [
         "2454",
         "聯發科",
         "2140000",
-        "6.850%"
+        "6.860%"
       ],
       [
         "3017",
         "奇鋐",
         "2900000",
-        "6.280%"
+        "6.110%"
       ],
       [
         "3653",
         "健策",
         "1200000",
-        "5.590%"
+        "5.500%"
       ],
       [
         "2383",
         "台光電",
         "1585000",
-        "5.380%"
+        "5.370%"
       ],
       [
         "3443",
         "創意",
         "845000",
-        "4.690%"
+        "4.850%"
       ],
       [
         "3037",
         "欣興",
         "7300000",
-        "4.100%"
+        "3.930%"
       ],
       [
         "6223",
         "旺矽",
         "1000000",
-        "3.640%"
-      ],
-      [
-        "3711",
-        "日月光投控",
-        "6000000",
-        "2.810%"
+        "3.530%"
       ],
       [
         "2327",
         "國巨*",
         "8800000",
-        "2.650%"
+        "2.770%"
+      ],
+      [
+        "3711",
+        "日月光投控",
+        "6000000",
+        "2.770%"
       ],
       [
         "6669",
         "緯穎",
         "1950956",
-        "2.520%"
+        "2.550%"
       ],
       [
         "8996",
         "高力",
         "1880000",
-        "2.030%"
+        "1.980%"
       ],
       [
         "1303",
         "南亞",
         "10700000",
-        "2.000%"
+        "1.910%"
       ],
       [
         "2345",
         "智邦",
         "1260000",
-        "1.930%"
+        "1.910%"
       ],
       [
         "5274",
         "信驊",
         "180500",
-        "1.850%"
+        "1.830%"
       ],
       [
         "3008",
         "大立光",
         "450000",
-        "1.630%"
+        "1.670%"
       ],
       [
         "3189",
         "景碩",
         "4200000",
-        "1.630%"
+        "1.560%"
       ],
       [
         "3661",
         "世芯-KY",
         "285000",
-        "1.070%"
-      ],
-      [
-        "2313",
-        "華通",
-        "4500000",
-        "0.770%"
+        "1.110%"
       ],
       [
         "2408",
@@ -505,16 +499,22 @@ const source={
         "0.740%"
       ],
       [
+        "2313",
+        "華通",
+        "4500000",
+        "0.720%"
+      ],
+      [
         "1560",
         "中砂",
         "1100000",
-        "0.640%"
+        "0.630%"
       ],
       [
         "2317",
         "鴻海",
         "3200000",
-        "0.620%"
+        "0.630%"
       ],
       [
         "2882",
@@ -523,28 +523,22 @@ const source={
         "0.590%"
       ],
       [
-        "8046",
-        "南電",
-        "1150000",
-        "0.550%"
-      ],
-      [
         "6805",
         "富世達",
         "410000",
-        "0.510%"
+        "0.500%"
       ],
       [
         "2449",
         "京元電子",
         "3450000",
-        "0.510%"
+        "0.500%"
       ],
       [
         "6515",
         "穎崴",
         "170000",
-        "0.490%"
+        "0.480%"
       ],
       [
         "2368",
@@ -556,13 +550,7 @@ const source={
         "2360",
         "致茂",
         "300000",
-        "0.280%"
-      ],
-      [
-        "2059",
-        "川湖",
-        "45000",
-        "0.240%"
+        "0.270%"
       ],
       [
         "3044",
@@ -607,12 +595,6 @@ const source={
         "0.070%"
       ],
       [
-        "6442",
-        "光聖",
-        "60000",
-        "0.050%"
-      ],
-      [
         "2395",
         "研華",
         "80000",
@@ -649,8 +631,26 @@ const source={
         "0.020%"
       ],
       [
+        "2059",
+        "川湖",
+        "1000",
+        "0.010%"
+      ],
+      [
+        "3533",
+        "嘉澤",
+        "5000",
+        "0.010%"
+      ],
+      [
         "3264",
         "欣銓",
+        "1000",
+        "0.000%"
+      ],
+      [
+        "6442",
+        "光聖",
         "1000",
         "0.000%"
       ],
@@ -685,6 +685,12 @@ const source={
         "0.000%"
       ],
       [
+        "8046",
+        "南電",
+        "1000",
+        "0.000%"
+      ],
+      [
         "2301",
         "光寶科",
         "1000",
@@ -692,9 +698,9 @@ const source={
       ]
     ],
     "sourceFundCode": "63YTW",
-    "assetDate": "2026/12/14",
-    "netAssets": "107789043423",
-    "units": "14429019000",
+    "assetDate": "2026/12/15",
+    "netAssets": "104698874239",
+    "units": "14418519000",
     "priorRows": [
       [
         "3533",
@@ -739,8 +745,8 @@ const source={
   "00991A": {
     "name": "復華台灣未來50主動式ETF基金",
     "issuer": "復華投信",
-    "date": "2026/12/14",
-    "nav": "11.24",
+    "date": "2026/12/15",
+    "nav": "10.76",
     "stockWeight": "",
     "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
     "rows": [
@@ -748,163 +754,145 @@ const source={
         "2330",
         "台灣積體",
         "4000000",
-        "15.966%"
+        "16.282%"
       ],
       [
         "2383",
         "台光電子",
         "1450000",
-        "10.333%"
+        "10.477%"
       ],
       [
         "2454",
         "聯發科技",
         "1250000",
-        "8.397%"
+        "8.535%"
       ],
       [
         "3017",
         "奇鋐科技",
         "1800000",
-        "8.184%"
+        "8.078%"
       ],
       [
         "3037",
         "欣興電子",
         "5800000",
-        "6.832%"
+        "6.658%"
       ],
       [
         "2059",
         "川湖科技",
         "550000",
-        "6.243%"
+        "6.202%"
       ],
       [
         "1303",
         "南亞塑膠",
         "15000000",
-        "5.885%"
+        "5.694%"
       ],
       [
         "3711",
         "日月光投",
         "4800000",
-        "4.710%"
+        "4.714%"
       ],
       [
         "3653",
         "健策精密",
         "470000",
-        "4.599%"
+        "4.592%"
       ],
       [
         "2345",
         "智邦科技",
         "1300000",
-        "4.189%"
+        "4.194%"
       ],
       [
         "3189",
         "景碩科技",
         "5000000",
-        "4.069%"
+        "3.959%"
       ],
       [
         "5274",
         "信驊科技",
         "170500",
-        "3.660%"
+        "3.678%"
       ],
       [
         "8046",
         "南亞電路",
         "3600000",
-        "3.617%"
+        "3.543%"
       ],
       [
         "6223",
         "旺矽科技",
         "460000",
-        "3.516%"
+        "3.464%"
       ],
       [
         "3529",
         "力旺電子",
         "300000",
-        "1.986%"
+        "1.963%"
       ],
       [
         "2395",
         "研華股份",
         "500000",
-        "0.658%"
+        "0.672%"
+      ],
+      [
+        "2313",
+        "華通電腦",
+        "1900000",
+        "0.646%"
       ],
       [
         "3293",
         "鈊象電子",
         "190000",
-        "0.294%"
+        "0.305%"
       ],
       [
         "2603",
         "長榮海運",
         "600000",
-        "0.294%"
+        "0.302%"
       ],
       [
         "2308",
         "台達電子",
         "150000",
-        "0.275%"
-      ],
-      [
-        "2368",
-        "金像電子",
-        "220000",
-        "0.274%"
+        "0.281%"
       ],
       [
         "6669",
         "緯穎科技",
         "100000",
-        "0.272%"
+        "0.279%"
       ],
       [
         "2618",
         "長榮航空",
         "3000000",
-        "0.262%"
-      ],
-      [
-        "3665",
-        "貿聯-KY",
-        "100000",
-        "0.256%"
-      ],
-      [
-        "4958",
-        "臻鼎-KY",
-        "450000",
-        "0.251%"
-      ],
-      [
-        "2313",
-        "華通電腦",
-        "700000",
-        "0.250%"
+        "0.265%"
       ],
       [
         "2404",
         "漢唐集成",
         "150000",
-        "0.247%"
+        "0.259%"
       ],
       [
         "1477",
         "聚陽實業",
         "400000",
-        "0.208%"
+        "0.217%"
       ],
       [
         "1476",
@@ -925,15 +913,15 @@ const source={
         "0.002%"
       ],
       [
-        "2881",
-        "富邦金融",
-        "9000",
-        "0.002%"
-      ],
-      [
         "2382",
         "廣達電腦",
         "4000",
+        "0.002%"
+      ],
+      [
+        "2881",
+        "富邦金融",
+        "9000",
         "0.002%"
       ],
       [
@@ -961,21 +949,15 @@ const source={
         "0.002%"
       ],
       [
-        "6505",
-        "台塑石化",
-        "8000",
+        "2885",
+        "元大金融",
+        "9360",
         "0.001%"
       ],
       [
         "2891",
         "中國信託",
         "9000",
-        "0.001%"
-      ],
-      [
-        "2885",
-        "元大金融",
-        "9360",
         "0.001%"
       ],
       [
@@ -1009,6 +991,12 @@ const source={
         "0.000%"
       ],
       [
+        "2912",
+        "統一超商",
+        "1000",
+        "0.000%"
+      ],
+      [
         "2887",
         "台新新光",
         "8000",
@@ -1033,8 +1021,26 @@ const source={
         "0.000%"
       ],
       [
+        "2615",
+        "萬海航運",
+        "1000",
+        "0.000%"
+      ],
+      [
+        "2609",
+        "陽明海運",
+        "1000",
+        "0.000%"
+      ],
+      [
         "1216",
         "統一企業",
+        "1000",
+        "0.000%"
+      ],
+      [
+        "2610",
+        "中華航空",
         "1000",
         "0.000%"
       ],
@@ -1045,10 +1051,34 @@ const source={
         "0.000%"
       ]
     ],
-    "assetDate": "2026/12/14",
-    "netAssets": "51357927945",
-    "units": "4569416000",
+    "assetDate": "2026/12/15",
+    "netAssets": "49133238321",
+    "units": "4566916000",
     "retiredRows": [
+      [
+        "2368",
+        "金像電子",
+        "0",
+        ""
+      ],
+      [
+        "3665",
+        "貿聯-KY",
+        "0",
+        ""
+      ],
+      [
+        "4958",
+        "臻鼎-KY",
+        "0",
+        ""
+      ],
+      [
+        "6505",
+        "台塑石化",
+        "0",
+        ""
+      ],
       [
         "2303",
         "聯華電子",
@@ -1088,12 +1118,6 @@ const source={
       [
         "2886",
         "兆豐金融",
-        "0",
-        ""
-      ],
-      [
-        "2892",
-        "第一金融",
         "0",
         ""
       ]
@@ -1568,6 +1592,11 @@ const verifiedChanges={
     "12/14": {
       "2454": -446000,
       "2618": 2000000
+    },
+    "12/15": {
+      "2454": -434000,
+      "3231": -5797000,
+      "4979": -513000
     }
   },
   "00403A": {
@@ -2053,6 +2082,12 @@ const verifiedChanges={
       "6442": -70000,
       "8046": -1650000,
       "8069": 400000
+    },
+    "12/15": {
+      "2059": -44000,
+      "3533": 5000,
+      "6442": -59000,
+      "8046": -1149000
     }
   },
   "00991A": {
@@ -2544,15 +2579,26 @@ const verifiedChanges={
       "3231": -343000,
       "3653": 13000,
       "6223": 11000
+    },
+    "12/15": {
+      "2313": 1200000,
+      "2368": -220000,
+      "2609": 1000,
+      "2610": 1000,
+      "2615": 1000,
+      "2912": 1000,
+      "3665": -100000,
+      "4958": -450000,
+      "6505": -8000
     }
   }
 };
 const fundNotes={
-  "00981A": "12/14 的持有股數與比重來自統一投信官網，12/14 欄位為較 12/11 官網快照的實際股數異動。",
-  "00403A": "12/14 的持有股數與比重來自統一投信官網，12/14 欄位為較 12/11 官網快照的實際股數異動。",
-  "00991A": "12/14 的持有股數與比重來自復華投信官網，12/14 欄位為較 12/11 官網快照的實際股數異動。"
+  "00981A": "12/15 的持有股數與比重來自統一投信官網，12/15 欄位為較 12/14 官網快照的實際股數異動。",
+  "00403A": "12/15 的持有股數與比重來自統一投信官網，12/15 欄位為較 12/14 官網快照的實際股數異動。",
+  "00991A": "12/15 的持有股數與比重來自復華投信官網，12/15 欄位為較 12/14 官網快照的實際股數異動。"
 };
-window.MARKET_REPORT=window.MARKET_REPORT||null;fetch('https://xiaoyu-etf.pages.dev/data/inst.json?v=20261214').then(r=>r.ok?r.json():null).then(x=>{window.MARKET_REPORT=x;if(typeof render==='function')render()}).catch(()=>{});const fundOrder=['00981A','00403A','00991A'];
+window.MARKET_REPORT=window.MARKET_REPORT||null;fetch('https://xiaoyu-etf.pages.dev/data/inst.json?v=20261215').then(r=>r.ok?r.json():null).then(x=>{window.MARKET_REPORT=x;if(typeof render==='function')render()}).catch(()=>{});const fundOrder=['00981A','00403A','00991A'];
 let page='active', activeFund='00981A', selectedStock=null, trustMode='buy';
 const num=v=>Number(String(v??'').replaceAll(',','').replace('%',''))||0;
 const fmt=v=>Number(v).toLocaleString('en-US');
@@ -2562,7 +2608,7 @@ const weight1=v=>v==null||v===''?'':num(v).toFixed(1)+'%';
 const daily=fund=>verifiedChanges[fund][latestDate]||{};
 const dualBuys=Object.fromEntries(dates.map(d=>[d,new Set(Object.keys(verifiedChanges).flatMap(fund=>Object.entries(verifiedChanges[fund][d]||{}).filter(([,v])=>v>0).map(([code])=>code)).filter((code,i,arr)=>arr.indexOf(code)!==i))]));
 const officialLinks={"00981A":"https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW","00403A":"https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=63YTW","00991A":"https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold"};
-const xiaoyuAmounts={"00981A":{"date":"2026/12/14","buy":0.9,"sell":15.71,"net":-14.81},"00403A":{"date":"2026/12/14","buy":3.72,"sell":12.68,"net":-8.96},"00991A":{"date":"2026/12/14","buy":4.46,"sell":2.87,"net":1.59}};
+const xiaoyuAmounts={"00981A":{"date":"2026/12/15","buy":0,"sell":24.18,"net":-24.18},"00403A":{"date":"2026/12/15","buy":0.07,"sell":8.57,"net":-8.5},"00991A":{"date":"2026/12/15","buy":2.06,"sell":3.86,"net":-1.8}};
 function xiaoyuMetrics(fund){const f=source[fund],x=xiaoyuAmounts[fund];return x&&x.date===f?.date?x:null}
 const moneyYi=(v,sign=false)=>v==null?'—':(sign&&v>0?'+':sign&&v<0?'':'')+Number(v).toFixed(2)+' 億';
 function changedRows(fund){return [...source[fund].rows,...(source[fund].retiredRows||[])].filter(r=>num(r[2])>1000||dates.some(d=>verifiedChanges[fund][d]?.[r[0]])).sort((a,b)=>num(b[3])-num(a[3]));}
