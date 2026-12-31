@@ -28,7 +28,7 @@ th{background:#f5eff9}
 .legend-item i{border:1px solid rgba(73,56,88,.32)}
 .trust-table .stock-btn,.trust-table .stock-btn .name{color:var(--ink)}
 .streak-star{color:#9368b2;font-weight:800;margin-right:2px}
-@media(max-width:760px){.side{width:100%}}
+@media(max-width:760px){.side{width:100%}.report-grid>.table-card:nth-child(2) table{min-width:0;table-layout:fixed}.report-grid>.table-card:nth-child(2) th:first-child,.report-grid>.table-card:nth-child(2) td:first-child{position:static;width:60%;white-space:normal;overflow-wrap:anywhere}}
 </style>
 </head><body><div class="shell"><aside class="side"><div class="brand">ETF 追蹤<small>官方持股資料</small></div><div class="nav-label">主要功能</div><button class="nav-item active" data-page="active">主動式 ETF</button><button class="nav-item" data-page="trust">主動式ETF買賣超</button><button class="nav-item" data-page="market">大盤日報</button><div class="side-foot" id="sideDate"></div></aside><main class="main"><header class="top"><div><h1 id="pageTitle"></h1><p class="sub" id="pageSub"></p></div><div class="status" id="status"></div></header><section id="app"></section></main></div><script src="https://xiaoyu-etf.pages.dev/data.js?v=20261231"></script><script>
 const dates=[
